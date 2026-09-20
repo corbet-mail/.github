@@ -11,9 +11,7 @@ configuration, impact assessment, and any known mitigations.
 
 ## Scope
 
-This organization maintains public Nix configuration mechanisms. Host-specific
-values, topology, credentials, and private deployment details are out of scope
-and must never be included in reports or reproductions.
+This organization maintains mail tooling and products (clients, JMAP libraries, webmail, triage agents). Server configuration, live mailboxes, credentials, topology, and counterparty material are out of scope and must never be included.
 
 ## Response
 
